@@ -1,0 +1,30 @@
+{
+  "feeds": "auto",
+  "header": false,
+  "rows": {
+    "top": 96,
+    "underRail": false,
+    "inset": 40,
+    "card": "yt_row",
+    "cardWidth": 420,
+    "cardGap": 28,
+    "rowHeight": 410,
+    "firstCard": "yt_hero_card",
+    "firstCardWidth": 340,
+    "firstCardGap": 26,
+    "firstRowHeight": 240,
+    "firstRowTop": 460
+  },
+  "grid": {
+    "top": 100,
+    "left": -1
+  },
+  "hero": {
+    "leftScrim": "images/hero_left.png",
+    "bottomScrim": "images/hero_bottom.png",
+    "titleWidth": 820,
+    "titleSize": 52,
+    "videoPreview": true
+  },
+  "tintBelowFirstRow": true
+}

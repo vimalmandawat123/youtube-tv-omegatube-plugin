@@ -1,0 +1,11 @@
+{
+  "mode": "drawer",
+  "width": 96,
+  "openWidth": 320,
+  "shift": 0,
+  "panelColor": "background",
+  "panelOpenColor": "background",
+  "currentColor": "surfaceHigh",
+  "focusedColor": "surfaceFocused",
+  "focusedTextColor": "cardTextFocused"
+}

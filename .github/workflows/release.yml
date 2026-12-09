@@ -1,0 +1,51 @@
+name: Release Plugin
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate JSON files and verify tag matches plugin.json
+        run: |
+          for f in *.json; do
+            jq empty "$f"
+          done
+
+          TAG_VERSION="${GITHUB_REF_NAME#v}"
+          PLUGIN_VERSION="$(jq -r '.version' plugin.json)"
+
+          if [ -z "$PLUGIN_VERSION" ] || [ "$PLUGIN_VERSION" = "null" ]; then
+            echo "::error::Missing 'version' field in plugin.json"
+            exit 1
+          fi
+
+          if [ "$TAG_VERSION" != "$PLUGIN_VERSION" ]; then
+            echo "::error::Tag version ($TAG_VERSION) does not match plugin.json version ($PLUGIN_VERSION)"
+            exit 1
+          fi
+
+          echo "Verified version: $PLUGIN_VERSION"
+
+      - name: Build plugin.zip
+        run: |
+          chmod +x make-zip.sh
+          ./make-zip.sh
+          sha256sum plugin.zip
+
+      - name: Create GitHub Release and attach plugin.zip
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" plugin.zip \
+            --title "$GITHUB_REF_NAME" \
+            --generate-notes

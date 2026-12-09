@@ -1,0 +1,10 @@
+{
+  "id": "io.github.vimalmandawat123.youtube-tv",
+  "name": "@name",
+  "version": "1.0.0",
+  "author": "vimalmandawat123",
+  "description": "@description",
+  "homepage": "https://github.com/vimalmandawat123/youtube-tv-omegatube-plugin",
+  "sdk": "1.0",
+  "update": "https://github.com/vimalmandawat123/youtube-tv-omegatube-plugin/releases/latest/download/plugin.zip"
+}
