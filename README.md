@@ -1,6 +1,6 @@
-# YouTube TV Classic for OmegaTube
+# YouTube TV Liquid Glass for OmegaTube
 
-A dark interface plugin for OmegaTube modeled after the official YouTube TV app (`#0f0f0f` canvas, `#ff0033` accent, collapsible left drawer, white focus ring, and ambient hero preview).
+A liquid-glass interface for OmegaTube with translucent navy panels, soft iridescent highlights, rounded surfaces, a cool blue focus accent, and an ambient hero preview.
 
 ## Install in OmegaTube
 

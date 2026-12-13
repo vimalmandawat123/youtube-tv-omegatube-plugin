@@ -1,14 +1,14 @@
 {
   "en": {
-    "name": "YouTube TV Classic",
-    "description": "Clean dark interface modeled after the official YouTube TV app: #0f0f0f canvas, YouTube red accents, collapsible drawer, and ambient hero preview."
+    "name": "YouTube TV Liquid Glass",
+    "description": "A translucent liquid-glass interface with frosted panels, cool iridescent accents, a soft edge-lit focus state, and an ambient hero preview."
   },
   "fr": {
-    "name": "YouTube TV Classic",
-    "description": "Interface sombre inspirée de l'application officielle YouTube TV : fond #0f0f0f, accents rouge YouTube et aperçu immersif."
+    "name": "YouTube TV Liquid Glass",
+    "description": "Interface translucide avec panneaux givrés, accents irisés, contour lumineux au focus et aperçu immersif."
   },
   "es": {
-    "name": "YouTube TV Classic",
-    "description": "Interfaz oscura inspirada en la app oficial de YouTube TV: fondo #0f0f0f, acentos rojo YouTube y vista previa inmersiva."
+    "name": "YouTube TV Liquid Glass",
+    "description": "Interfaz translúcida con paneles esmerilados, acentos irisados, contorno luminoso al enfocar y vista previa inmersiva."
   }
 }

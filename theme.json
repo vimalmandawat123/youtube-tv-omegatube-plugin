@@ -1,36 +1,36 @@
 {
   "colors": {
-    "background": "#0f0f0f",
-    "pageTint": "#0f0f0f",
-    "surface": "#212121",
-    "surfaceHigh": "#272727",
-    "surfaceFocused": "#f1f1f1",
-    "cardInfo": "#0f0f0f",
-    "cardInfoFocused": "#f1f1f1",
-    "cardTextFocused": "#0f0f0f",
-    "textFocusedDim": "#606060",
-    "accent": "#ff0033",
-    "text": "#f1f1f1",
-    "textDim": "#aaaaaa",
-    "textMuted": "#717171",
-    "scrim": "#000000cc",
-    "panel": "#181818",
-    "panelLine": "#2e2e2e",
-    "success": "#2ba640",
-    "glassButton": "#272727cc",
-    "glassPanel": "#181818e6",
-    "glassHigh": "#3f3f3fcc",
-    "icon": "#f1f1f1",
-    "iconDim": "#aaaaaa",
-    "iconFocused": "#0f0f0f"
+    "background": "#090b12",
+    "pageTint": "#090b12",
+    "surface": "#171c2bcc",
+    "surfaceHigh": "#252b3ddd",
+    "surfaceFocused": "#f4f8ff",
+    "cardInfo": "#121724cc",
+    "cardInfoFocused": "#eef5ff",
+    "cardTextFocused": "#10131f",
+    "textFocusedDim": "#697188",
+    "accent": "#79aaff",
+    "text": "#f5f7ff",
+    "textDim": "#c3cada",
+    "textMuted": "#929bb1",
+    "scrim": "#070910aa",
+    "panel": "#141926cc",
+    "panelLine": "#ffffff26",
+    "success": "#67dab0",
+    "glassButton": "#69779b33",
+    "glassPanel": "#141926cc",
+    "glassHigh": "#a8baff38",
+    "icon": "#f5f7ff",
+    "iconDim": "#bcc4d8",
+    "iconFocused": "#10131f"
   },
   "type": {
-    "title": 34,
-    "body": 24,
-    "small": 19
+    "title": 36,
+    "body": 25,
+    "small": 20
   },
   "radius": {
-    "card": 12,
-    "panel": 16
+    "card": 20,
+    "panel": 22
   }
 }

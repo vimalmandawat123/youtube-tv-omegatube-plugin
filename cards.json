@@ -1,26 +1,26 @@
 {
   "classic": {
     "info": "box",
-    "focusScale": 1.08,
+    "focusScale": 1.06,
     "mask": "round_mask",
     "shadow": null,
     "outline": "images/yt_ring.9.png",
-    "boxHeight": 108,
-    "boxColor": "cardInfo",
-    "boxFocusedColor": "cardInfoFocused",
+    "boxHeight": 112,
+    "boxColor": "glassPanel",
+    "boxFocusedColor": "surfaceFocused",
     "textFocusedColor": "cardTextFocused"
   },
   "yt_row": {
     "base": "classic",
-    "focusScale": 1.08,
-    "boxHeight": 112,
-    "boxColor": "background",
-    "boxFocusedColor": "cardInfoFocused",
+    "focusScale": 1.06,
+    "boxHeight": 116,
+    "boxColor": "glassPanel",
+    "boxFocusedColor": "surfaceFocused",
     "textFocusedColor": "cardTextFocused"
   },
   "yt_hero_card": {
     "info": "none",
-    "focusScale": 1.08,
+    "focusScale": 1.06,
     "mask": "round_mask",
     "shadow": null,
     "outline": "images/yt_ring.9.png"

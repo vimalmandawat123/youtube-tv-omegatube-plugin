@@ -2,9 +2,9 @@
   "feeds": "auto",
   "header": false,
   "rows": {
-    "top": 96,
+    "top": 104,
     "underRail": false,
-    "inset": 40,
+    "inset": 48,
     "card": "yt_row",
     "cardWidth": 420,
     "cardGap": 28,
