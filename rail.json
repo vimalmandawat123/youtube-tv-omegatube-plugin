@@ -3,9 +3,9 @@
   "width": 104,
   "openWidth": 340,
   "shift": 0,
-  "panelColor": "glassPanel",
-  "panelOpenColor": "glassPanel",
-  "currentColor": "glassHigh",
+  "panelColor": "monoPanel",
+  "panelOpenColor": "monoPanel",
+  "currentColor": "monoHigh",
   "focusedColor": "surfaceFocused",
   "focusedTextColor": "cardTextFocused"
 }

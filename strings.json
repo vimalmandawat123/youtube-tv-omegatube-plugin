@@ -1,14 +1,14 @@
 {
   "en": {
-    "name": "YouTube TV Liquid Glass",
-    "description": "A translucent liquid-glass interface with frosted panels, cool iridescent accents, a soft edge-lit focus state, and an ambient hero preview."
+    "name": "YouTube TV AMOLED",
+    "description": "A monochrome AMOLED theme with pure black surfaces, crisp white text, and high-contrast focus states."
   },
   "fr": {
-    "name": "YouTube TV Liquid Glass",
-    "description": "Interface translucide avec panneaux givrés, accents irisés, contour lumineux au focus et aperçu immersif."
+    "name": "YouTube TV AMOLED",
+    "description": "Thème monochrome AMOLED avec surfaces entièrement noires, texte blanc net et états de focus à contraste élevé."
   },
   "es": {
-    "name": "YouTube TV Liquid Glass",
-    "description": "Interfaz translúcida con paneles esmerilados, acentos irisados, contorno luminoso al enfocar y vista previa inmersiva."
+    "name": "YouTube TV AMOLED",
+    "description": "Tema monocromo AMOLED con superficies negras puras, texto blanco nítido y estados de enfoque de alto contraste."
   }
 }

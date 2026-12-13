@@ -6,7 +6,7 @@
     "shadow": null,
     "outline": "images/yt_ring.9.png",
     "boxHeight": 112,
-    "boxColor": "glassPanel",
+    "boxColor": "monoPanel",
     "boxFocusedColor": "surfaceFocused",
     "textFocusedColor": "cardTextFocused"
   },
@@ -14,7 +14,7 @@
     "base": "classic",
     "focusScale": 1.06,
     "boxHeight": 116,
-    "boxColor": "glassPanel",
+    "boxColor": "monoPanel",
     "boxFocusedColor": "surfaceFocused",
     "textFocusedColor": "cardTextFocused"
   },

@@ -1,6 +1,6 @@
-# YouTube TV Liquid Glass for OmegaTube
+# YouTube TV AMOLED for OmegaTube
 
-A liquid-glass interface for OmegaTube with translucent navy panels, soft iridescent highlights, rounded surfaces, a cool blue focus accent, and an ambient hero preview.
+A monochrome AMOLED interface for OmegaTube with pure black surfaces, crisp white text, neutral gray hierarchy, and high-contrast focus states.
 
 ## Install in OmegaTube
 
